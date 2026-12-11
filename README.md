@@ -1,6 +1,6 @@
 # SMVac
 
-[![CI](https://github.com/namangoyal31/SMVac/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/namangoyal31/SMVac/actions/workflows/ci.yml)
+[![CI](https://github.com/namangoyal31/SMVac/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/namangoyal31/SMVac/actions/workflows/ci.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25093740.svg)](https://doi.org/10.5281/zenodo.25093740)
 
 Analytical approximations versus a numerical reference for electroweak vacuum decay.
 
@@ -188,6 +188,7 @@ sources, and the limitations.
   title   = {SMVac: analytical approximations versus a numerical reference for electroweak vacuum decay},
   year    = {2026},
   url     = {https://namangoyal31.github.io/smvac/},
+  doi     = {10.5281/zenodo.25093740},
 }
 ```
 

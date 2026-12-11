@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "SMVac: analytical approximations versus a numerical reference for electroweak vacuum decay"
+doi: "10.5281/zenodo.25093740"
 date-released: "2026-12-11"
 license: MIT
 url: "https://namangoyal31.github.io/smvac/"
