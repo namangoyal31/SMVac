@@ -47,19 +47,13 @@ venv/
 ehthumbs.db
 Thumbs.db
 
-# Project specific
-external/
-results/*.csv
-
-# Ignore generated data chunks
-data/data_numerical_chunk_*.csv
-data/analytical_data_chunk_*.csv
-
-# Ignore compiled binaries
-apps/*.exe
-apps/*.o
-apps/*.out
-
-# Python
-__pycache__/
-*.pyc
+# Build trees and transient outputs
+build/
+build_*/
+*.tmp
+# Fresh (uncompressed) scan outputs: the committed versions are results/*.csv.gz
+results/controlled_cw1.csv
+results/controlled_tree.csv
+results/exploratory_cw1.csv
+results/full_plane_cw1.csv
+results/closeup_cw1.csv

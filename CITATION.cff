@@ -1,9 +1,26 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
+title: "SMVac: analytical approximations versus a numerical reference for electroweak vacuum decay"
+date-released: "2026-12-11"
+license: MIT
+url: "https://namangoyal31.github.io/smvac/"
+repository-code: "https://github.com/namangoyal31/SMVac"
 authors:
   - family-names: "Goyal"
     given-names: "Naman"
-title: "SMVac: Precision Computation of Electroweak Vacuum Stability in the Standard Model"
-version: 1.0.0
-date-released: 2026-07-01
-url: "https://github.com/namangoyal31/SMVac"
+    affiliation: "Indian Institute of Science (IISc), Bangalore"
+    orcid: "https://orcid.org/0009-0008-8889-6345"
+abstract: >-
+  SMVac computes the tree-level O(4) bounce action of the RG-improved Standard Model potential (three-loop running,
+  one-loop or MS-bar effective quartic) by solving the bounce equation numerically, with a per-point uncertainty.
+  The numerical action is used to test analytical approximations: the Fubini-Lipatov formula, the first- and
+  second-order running corrections of Espinosa (2020), and resummed and variational estimates, including their
+  breakdown near the absolute-stability boundary. Phase diagrams of the (M_h, M_t) plane show the measured masses
+  with their 1 sigma and 2 sigma regions. The one-loop decay rate is not computed.
+keywords:
+  - vacuum stability
+  - phase diagram
+  - Higgs boson
+  - renormalization group
+  - bounce action
+  - vacuum decay
